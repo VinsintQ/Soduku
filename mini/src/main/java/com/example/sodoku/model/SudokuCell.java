@@ -1,4 +1,4 @@
-package com.project.mini.model;
+package com.example.sodoku.model;
 
 
 public class SudokuCell {

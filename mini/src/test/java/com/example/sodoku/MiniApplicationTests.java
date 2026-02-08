@@ -1,4 +1,4 @@
-package com.project.mini;
+package com.example.sodoku;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

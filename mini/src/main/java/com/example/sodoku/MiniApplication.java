@@ -1,4 +1,4 @@
-package com.project.mini;
+package com.example.sodoku;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

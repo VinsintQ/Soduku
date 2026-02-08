@@ -1,8 +1,8 @@
 
 package com.example.sodoku.service;
 
-import com.example.sudoku.exception.InvalidCharacterException;
-import com.example.sudoku.exception.SudokuFileNotFoundException;
+import com.example.sodoku.exception.SudokuFileNotFoundException;
+import com.example.sodoku.exception.InvalidCharacterException;
 import org.springframework.stereotype.Service;
 import org.springframework.web.multipart.MultipartFile;
 
